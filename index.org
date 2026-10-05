@@ -7,33 +7,36 @@
 :custom_id: intro
 :end:
 Even the spell checker needs a dash there to understand what I'm making but let me explain...
-What if you had a monophonic source that is _untunable to musical standards_ with a side effect of *sounding different*.
+What if you had a monophonic source that is /untunable to musical standards/, with a side effect of sounding different.
 ** why untunable though?
 :properties:
 :custom_id: intro_second
 :end:
-The basic reason could be traced back to skill issues but I will defend my self a bit.
-There are no guides (/except some online resources)/ or a clear distinct way to manufacture _complied_ electronic instruments due to trademarked and copyrighted information for circuits but also the amount of money to comply with regulations (CE, FCC certs) have made most of the companies not to disclose part of the machines.
-So the idea is using the available online information acquired from decades of studying and manufacturing tunable _non musical_ oscillators for various applications like microwave ovens, portable radios, arbitrary function generators among others to create a new bread of electronic instruments.
+The basic reason could be traced back to skill issues, although I will defend my self a bit.
+There are no guides (/except some online resources),/ or a clear distinct way to manufacture /complied electronic instruments/. Due to trademarked and copyrighted information for circuits, the amount of money to comply with regulations (CE, FCC certs) and other reasons, made most of the companies not to disclose part of the machines.
+That notion is shifting towards /ownership/ for electronic equipment. More and more people wanting to modify and share those modifications on hardware /and/or/ in software.
 
-This is the goal of [[./about.org][this project]]. The [[file:./experiments.org][why's and how's here]].
+So the idea is using the available online information, acquired from decades of other people studying and manufacturing tunable _non musical_ oscillators, for various applications like microwave ovens, portable radios, arbitrary function generators among others, to create a new bread of electronic instruments.
+This is the goal of [[./about.org][awfulbytes]]. Information for the oscillator [[file:./experiments.org][here]].
 * online starting points
 :properties:
 :custom_id: starting_points
 :end:
-There is information and I will make my best to have some of them here but it is sparse and most of it collectively acquired, on places like [[https://www.modwiggler.com/][modwiggler]] and [[https://musicfromouterspace.com/][MFOS]], currently maintained by [[https://synthcube.com/][synthCube]], but also generic technical questions will be found at [[https://www.eevblog.com/forum/][EEVblog]]. Modwiggler is still active but MFOS is a freezed capsule of analog electronics and the best place to start if you know what a resistor, a capacitor, a inductor, and a transistor are (Operational Amplifiers but are build from NPN's and PNP's in arrangements). If all these words are vaguely familiar you can start from the first link [[resources][here]].
+There is /some/ information and I will make my best to have as many as possible here. Most of it is collectively acquired, on places like [[https://www.modwiggler.com/][modwiggler]] and [[https://musicfromouterspace.com/][MFOS]] currently maintained by [[https://synthcube.com/][synthCube]], also generic and deep technical questions at [[https://www.eevblog.com/forum/][EEVblog]]. Modwiggler is still active, MFOS is a freezed /time-capsule/ of analog electronics and a place to start if you know what a resistor, a capacitor, an inductor, and a transistor are. If all these words are vaguely familiar to you, start from the first link listed @resources.
+
+Here is the crazy part. You will feel like you surf the old web. The unscripted stuff people made.
 * resources
 :properties:
 :custom_id: resources
 :end:
-The list can be changed but the order will be with importance. I found that would be better if I didn't list books and studies I read but the resources that led me to those books and leave up to you to read and criticize them making your own path.
+The list can change but the order will decent with relevance. I found that would be better if I didn't list books and studies here, but the resources that led me to these and leave you to read and criticize them.
 - Eurorack Systems
   - [[https://pichenettes.github.io/mutable-instruments-documentation/tech_notes/education/][Mutable Instruments Education chapter]]
-    This is how I became aware of the possibility to manufacture something. There is a clean and difficulty order skill set explained.
+    This is how I became aware of the possibility to manufacture something.
   - [[https://github.com/pichenettes/eurorack][Mutable Instruments source code]]
-    The best book is someone's production code and there is no better codebase.
+    The best book is someone's production code, haven't found a better codebase /yet/.
 - people
-    I will let them introduce their selves but it's worth checking out their corners on the net.
+    I will let them introduce their selves at their corners on the net.
   - [[https://www.reaperworld.com/][Gary Kramlich]]
   - [[https://down2core.com/][yaspr]]
 There will be more but give me some time™.
