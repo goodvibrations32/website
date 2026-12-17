@@ -1,9 +1,13 @@
 :root{
     color-scheme: light dark;
 }
+#content {
+    max-width: 50em;
+    margin: auto;
+}
 html, body{ 
     background: #032339;
-    color: #fdf5e6;
+    /* color: #fdf5e6; */
     scrollbar-color: #50c484 #032339;
     font-size: 24px;
     @media (max-width: 850px) {
