@@ -9,7 +9,6 @@ Then it was about time to transfer all this knowledge to more constrained enviro
 
 Form-factor it as you want. There is a Eurorack System format currently at a pre-production stage with the ambition to get it produced.
 
-#+name: coding_style
 #+begin_src C
 static inline bool read_gpio(struct gpio *g){
     return (pin->port_id->IDR & (1U << pin->id) ? 1U : 0);

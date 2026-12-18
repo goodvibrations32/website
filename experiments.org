@@ -24,6 +24,9 @@ An old interview from Frank Zappa commenting guitar solos amplified that thought
 :end:
 A pre-production development board is on the way to clean up some ground bounce and a bit of switching noise we measure on the breadboard but most of the value lies on software. The hardware bits are all copied, but modified where needed, from Mutable Instruments' designs. The code is build from scratch by me with influence and inspiration from the STM LL libraries and code from other projects such as [[https://miniaud.io/][miniaudio]], [[https://www.dafx.de/DAFX_Book_Page/][DAFX]] but most embedded best moves came from pichenettes. The vendor libraries are used wherever possible to minimize confusion for a new reader.
 ** documentation
+:properties:
+:CUSTOM_ID: docs_info
+:end:
 There is a primitive man page for the basic and also the README has the "starting stuff"... Online resources are available and equivalent and building instructions are in both places for ease. [[file:experiments_instructions.org][The web version]] will be available in hard copy form (on pdf or something for storage but you could download html also!).
 ** schematics and pcb design
 :properties:

@@ -16,6 +16,9 @@ When all computation steps finish, the interrupts handle the DAC trigger and ADC
 
 As a build system - [[https://mesonbuild.com][Meson]] for simplicity, a Makefile could be also adequate (we just compile files and link them together) but Meson handles cross-compilation nicely so we ended up here.
 * dependencies
+:properties:
+:CUSTOM_ID: dependencies
+:end:
 I know nobody likes them but /almost everybody/ needs them. [[https://mesonbuild.com/][Meson]] as a build system, is generating [[https://ninja-build.org/][Ninja]] build files.
 Then the /run_ target()/ command makes most of the invocation by the user through ninja. In the crossing.txt file, as the name implies, all cross compilation bits live.
 
@@ -23,6 +26,9 @@ As for the compiler, *arm-none-eabi* gcc (GNU's Compiler Collection) is used and
 
 Flashing the device with *st-flash* supplied by ST and widely distributed. There should be no problem installing these and choosing a local directory exposed to the shell for execution. Archlinux packages it under the name [[https://archlinux.org/packages/extra/x86_64/stlink/][stlink]]. I advise you to read the man pages for st-util(1) and st-flash(1).
 * configuring the build directory
+:properties:
+:CUSTOM_ID: configure_build
+:end:
 First time
 #+begin_src sh
 $ meson setup build --cross-file crossing.txt
@@ -33,6 +39,9 @@ Refresh build files when a change happens in meson.build || crossing.txt
 $ meson setup build --wipe --cross-file crossing.txt
 #+end_src
 * building and flashing
+:properties:
+:CUSTOM_ID: build_and_flash
+:end:
 Generate .bin and .elf files with /-Osize | -Ofast/ optimizations.
 These can change in meson.build.
 #+begin_src sh
