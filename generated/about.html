@@ -225,15 +225,15 @@ Form-factor it as you want. There is a Eurorack System format currently at a pre
 </p>
 
 <div class="org-src-container">
-<pre class="src src-C" id="orgd1097da"><code><span style="color: #ffffff;">static</span> <span style="color: #ffffff;">inline</span> <span style="color: #8cde94;">bool</span> <span style="color: #ffffff;">read_gpio</span>(<span style="color: #ffffff;">struct</span> <span style="color: #8cde94;">gpio</span> *<span style="color: #c1d1e3;">g</span>){
-    <span style="color: #ffffff;">return</span> (pin-&gt;port_id-&gt;IDR &amp; (1U &lt;&lt; pin-&gt;id) ? 1U : 0);
+<pre class="src src-C" id="orgb866cf8"><code><span class="org-keyword">static</span> <span class="org-keyword">inline</span> <span class="org-type">bool</span> <span class="org-function-name">read_gpio</span>(<span class="org-keyword">struct</span> <span class="org-type">gpio</span> *<span class="org-variable-name">g</span>){
+    <span class="org-keyword">return</span> (pin-&gt;port_id-&gt;IDR &amp; (1U &lt;&lt; pin-&gt;id) ? 1U : 0);
 }
-<span style="color: #8cde94;">int</span> <span style="color: #ffffff;">main</span>(<span style="color: #8cde94;">void</span>){
-    <span style="color: #8cde94;">uint32_t</span> <span style="color: #c1d1e3;">some</span> = 0;
-    <span style="color: #ffffff;">while</span>(<span style="color: #7ad0c6;">true</span>){
+<span class="org-type">int</span> <span class="org-function-name">main</span>(<span class="org-type">void</span>){
+    <span class="org-type">uint32_t</span> <span class="org-variable-name">some</span> = 0;
+    <span class="org-keyword">while</span>(<span class="org-constant">true</span>){
         some = read_gpio(&amp;my_beautiful_pin_struct);
     }
-    <span style="color: #ffffff;">return</span> reset_handler;
+    <span class="org-keyword">return</span> reset_handler;
 }
 </code></pre>
 </div>

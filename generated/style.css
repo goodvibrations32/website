@@ -144,14 +144,6 @@ pre{
     }
 }
 
-pre span.org-string                      {color:#000080;}
-pre span.org-keyword                     {color:#fef0d3;}
-pre span.org-variable-name               {color:#C1D1E3;}
-pre span.org-function-name               {color:#fef0d3;}
-pre span.org-type                        {color:#8CDE94;}
-pre span.org-preprocessor                {color:#8CDE94;font-weight:bold;}
-pre span.org-constant                    {color:#D0372D;}
-
 *::selection{
     background: #0000f0;
     color: #ffffff;
@@ -284,3 +276,11 @@ hr{
     color: #D1B897;
     text-align: center;
 }
+
+pre span.org-string                      {color:#000080;}
+pre span.org-keyword                     {color:#ffffff;}
+pre span.org-variable-name               {color:#d1e1ec;}
+pre span.org-function-name               {color:#ffffff;font-weight:bold;}
+pre span.org-preprocessor                {color:#8CDE94;font-weight:bold;}
+pre span.org-constant                    {color:#7ad0c6;}
+pre span.org-type                        {color:#8cde94;}
