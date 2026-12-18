@@ -31,6 +31,8 @@ p{
     color: #fdf5e6;
     @media (max-width: 850px) {
         font-size: 14px;
+        margin-left:  25px;
+        margin-right: 25px;
     }
     @media(prefers-color-scheme: light){
         text-align: start;
@@ -130,11 +132,14 @@ pre{
     /* margin-bottom: -10px; */
     border-radius: 0px;
     scrollbar-color: #0cde94 #032339;
-    line-height: 18px;
+    line-height: 19px;
+    padding: 8pt;
     @media(max-width: 850px){
-        line-height: 12px;
-        margin-left: 55px;
-        margin-right: 65px;
+        line-height: 14px;
+        margin-left: 30px;
+        margin-right: 40px;
+        padding: 8pt;
+        margin: 1.2em;
     }
     @media(prefers-color-scheme: light){
         background: #009f99;
@@ -284,3 +289,15 @@ pre span.org-function-name               {color:#ffffff;font-weight:bold;}
 pre span.org-preprocessor                {color:#8CDE94;font-weight:bold;}
 pre span.org-constant                    {color:#7ad0c6;}
 pre span.org-type                        {color:#8cde94;}
+
+ul:last-of-type {
+}
+.org-ul{
+    margin-left: 50px;
+    margin-right: 50px;
+    @media(max-width: 850px){
+        margin-left:  20px;
+        margin-right: 20px;
+        padding-inline-start: 5px;
+    }
+}

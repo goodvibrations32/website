@@ -3,15 +3,10 @@
 #+HTML_HEAD: <link rel="icon" href="/assets/favicon.ico">
 #+HTML: <nav class="navbar">
 #+HTML:   <ul>
-#+HTML:     <sep>||</sep>
 #+HTML:     <li><a href="https://awfulbytes.org">home</a></li>
-#+HTML:     <sep>|</sep>
 #+HTML:     <li><a href="https://awfulbytes.org/projects.html">projects</a></li>
-#+HTML:     <sep>|</sep>
 #+HTML:     <li><a href="https://awfulbytes.org/about.html">about</a></li>
-#+HTML:     <sep>|</sep>
 #+HTML:     <li><a href="https://awfulbytes.org/contact.html">contact</a></li>
-#+HTML:     <sep>||</sep>
 #+HTML:   </ul><hr />
 #+HTML: </nav>
 @@html:<h1 class="title" align="center" style="font-size: 200px;">@@{{{title}}}@@html:</h1>@@
